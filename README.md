@@ -184,3 +184,35 @@ Harshit Rastogi
 
 **Task:** Day 3 – HTML5 Any 3 Tasks
 ________________________________________________________________________________________________________________________________________________________________
+
+## Day 4 – Basic School Website Using HTML5
+
+**Project Description:**
+
+Created a Basic School Website using HTML5 as part of my internship learning.
+
+**Topics Covered:**
+- HTML5 Semantic Elements
+- Headings and Paragraphs
+- Navigation Links
+- Lists and Tables
+- Images and Image Gallery
+- HTML Forms and Input Fields
+- Header, Main, Section and Footer
+
+**Project Features:**
+- Home Page
+- About School
+- Courses & Classes
+- Facilities
+- Image Gallery
+- Contact Us Form
+
+**Learning Outcome:**
+
+Learned how to create a structured multi-section school website using HTML5 and practiced using semantic elements, tables, images, hyperlinks and forms.
+
+**Deployment:** Netlify
+
+**Status:** Completed ✅
+________________________________________________________________________________________________________________________________________________________________
