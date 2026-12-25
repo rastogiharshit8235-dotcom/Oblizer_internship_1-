@@ -216,3 +216,44 @@ Learned how to create a structured multi-section school website using HTML5 and 
 
 **Status:** Completed ✅
 ________________________________________________________________________________________________________________________________________________________________
+## Day 5 – Multi-Page Personal Portfolio Website
+
+**Project:** Create a Personal Portfolio Website using HTML5.
+
+### Project Description
+Created a multi-page personal portfolio website using HTML5 to showcase my personal information, education, technical skills, projects, certifications, resume and contact details.
+
+### Pages Included
+1. Home
+2. About Me
+3. Education
+4. Skills
+5. Projects
+6. Certifications & Achievements
+7. Resume
+8. Contact Us
+
+### HTML5 Concepts Used
+- HTML5 Semantic Elements
+- Headings and Paragraphs
+- Lists and Tables
+- Images and Hyperlinks
+- Forms and Input Fields
+- Navigation Links
+- Resume Download Option
+
+### Technologies Used
+- HTML5
+
+### Learning Outcomes
+- Learned to create multi-page websites.
+- Practiced HTML5 semantic elements.
+- Learned to connect multiple pages using navigation links.
+- Improved my understanding of HTML forms, tables and images.
+
+**Status:** Completed 🚀
+
+**Internship:** Oblizer Infotech  
+**Day:** 5 | Week: 1
+
+____________________________________________________________________________________________________________________________________________________________
